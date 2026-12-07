@@ -1,9 +1,9 @@
 cask "codex-tools" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.2.2"
-  sha256 arm:   "2a98991c9e28abf3ac962bd1031b80f6a0c1eb4ec4690b529c66f2877758c49b",
-         intel: "edbd7be471606d9fc6397ded294f98599c9da0a9cf0009e89c0dc20f85bbaa95"
+  version "3.2.3"
+  sha256 arm:   "4c00296f3cccf8a64f0b7867f6e1b45e2468a1b578e691e6d9dea5d5dc6b7309",
+         intel: "91ba5f07575145ee0ac374faa48639dc4a0a92fd075efb526579cc4f4c709015"
 
   url "https://github.com/170-carry/codex-tools/releases/download/v#{version}/Codex.Tools_#{version}_#{arch}.dmg"
   name "Codex Tools"
@@ -14,6 +14,8 @@ cask "codex-tools" do
     url "https://github.com/170-carry/codex-tools/releases/latest"
     strategy :github_latest
   end
+
+  depends_on :macos
 
   app "Codex Tools.app"
 end
