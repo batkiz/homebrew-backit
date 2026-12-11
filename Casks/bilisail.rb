@@ -1,9 +1,9 @@
 cask "bilisail" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.3.2+8"
-  sha256 arm:   "f7a5b9f1080a20469baab4a116af58ecb9bd9f2f881c584fa2f3115645ff67fd",
-         intel: "d186e39ab2e90135c05b823db1f0abe9efbb626b62505b2ada2b759886704934"
+  version "1.3.2+9"
+  sha256 arm:   "2ee2ff6808ff25fde325ac56e76bad1df915e4ddfeaca30a27a988c1369f7f6c",
+         intel: "e32279574d8b67754f6e2cfba5146ebea3d67cbc40f98114f51db984dfff95f8"
 
   url "https://github.com/CKopoer/BiliSail/releases/download/v#{version}/BiliSail-#{version}-macos-#{arch}.dmg"
   name "BiliSail"

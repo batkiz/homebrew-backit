@@ -1,17 +1,17 @@
 class Irust < Formula
   desc "Interactive Rust REPL"
   homepage "https://github.com/sigmaSd/IRust"
-  version "1.77.1"
+  version "1.77.2"
   license "MIT"
 
   on_arm do
     url "https://github.com/sigmaSd/IRust/releases/download/irust%40#{version}/irust-aarch64-apple-darwin", using: :nounzip
-    sha256 "3dbbae83fec3ad681bcff64182bd50c6bad25bf02d33cbd840c9420836dd6dd5"
+    sha256 "414b1e087608948f7c012748526e16df16cd7dc6d2f175522b32c571136e55a5"
   end
 
   on_intel do
     url "https://github.com/sigmaSd/IRust/releases/download/irust%40#{version}/irust-x86_64-apple-darwin", using: :nounzip
-    sha256 "090df094022fa7d1d938ca82e72c22154ba8428a28cabe6c88c2ffcfe1bf6d84"
+    sha256 "5f27b402390ab39f78ee29c66309fc674d0bbef0747868522ce341c2a507dca1"
   end
 
   livecheck do
