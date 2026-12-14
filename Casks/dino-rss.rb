@@ -15,5 +15,7 @@ cask "dino-rss" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "Dinosaur Rss.app"
 end
