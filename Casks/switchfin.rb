@@ -1,9 +1,9 @@
 cask "switchfin" do
   arch arm: "Silicon", intel: "Intel"
 
-  version "0.9.6"
-  sha256 arm:   "ff5100c51ad69db59e3832c5d34019b1de324e2bc59e23047b515224e952ac58",
-         intel: "ec0c19d26e97923f8d8285e3be6e5c5aa82af768a821f29e1b4305d7208eb50b"
+  version "1.0.0"
+  sha256 arm:   "e0b560aab17092cb0ba7115ef826fe8f6d602d68b880f250fbd78e440b3e530f",
+         intel: "e9e1dc1364fd80867d17fb2af4398985ba27320325fd750a93aba7e1a8878b60"
 
   url "https://github.com/dragonflylee/switchfin/releases/download/#{version}/Switchfin-macOS-#{arch}.dmg"
   name "Switchfin"
