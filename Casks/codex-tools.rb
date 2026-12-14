@@ -1,9 +1,9 @@
 cask "codex-tools" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.3.1"
-  sha256 arm:   "2aa732592d5b1f28c1c9fe01700c8b513d14972354fa0a74878fe7da23081e94",
-         intel: "f4d22db570c69a187017f87fe90e257084369a70cfc01e4b7d94bc40c2f571ea"
+  version "3.3.2"
+  sha256 arm:   "64bde5ddb9e6988b099ad3a8a7a60fd648ac295ebc471d856f400f28f2cdfb0f",
+         intel: "eb0ad46ece43adc427250b423c0536136eace338229b5f9b9072c0ef461e4e81"
 
   url "https://github.com/170-carry/codex-tools/releases/download/v#{version}/Codex.Tools_#{version}_#{arch}.dmg"
   name "Codex Tools"

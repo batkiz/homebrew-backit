@@ -1,9 +1,9 @@
 cask "folia-major" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.8.2"
-  sha256 arm:   "713fb5c1d5ee7980442f2d8e77e09661fa5be16632946d74d2ae3c2812dfd8a3",
-         intel: "a0e4cc81e56fa5da4a526ba81fb3430f7281be7972256b72d25d83ebd49f930e"
+  version "0.8.4"
+  sha256 arm:   "8a48a2d0c4a7ca9f4af88966d1f300cbab2feb2c4ed256550f9df7c22a9a2a3d",
+         intel: "777a3b8be9ce5c7c530bbb1e06fed3c105d10ac005ec71b95e69a9d208da1cd1"
 
   url "https://github.com/chthollyphile/folia-major/releases/download/v#{version}/Folia-#{version}-#{arch}.dmg"
   name "Folia"
