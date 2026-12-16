@@ -1,9 +1,9 @@
 cask "mingle" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.21"
-  sha256 arm:   "ee024274ae69bac4709c953e0e8c96213d94ac2afd5e679ac5d5597a7ba52078",
-         intel: "13717b3a47e5f3018556c310c276f64a299b45a28d045d30c8f220eae1be355f"
+  version "0.4.22"
+  sha256 arm:   "c0305521e0a826a5a8d30eba8c044529190bb01f9e017167ecad25c8cdd9d9fd",
+         intel: "f4fc4110f51ceb0de8a9b15ac57a399118d0a534ff9cddafb44105bb7f9dd220"
 
   url "https://github.com/earayu/Mingle/releases/download/v#{version}/mingle-#{version}-#{arch}.dmg"
   name "Mingle"
